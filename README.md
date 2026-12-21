@@ -2,13 +2,13 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- 🎓 **B.Sc. in Computational Science & Artificial Intelligence** at **Zewail City of Science and Technology** (2023 – 2027) · 📍 Giza, Egypt
-- 💻 **Software Engineer** with strong foundations in **Data Structures & Algorithms**, **Object-Oriented Design**, and **Scalable Web Applications**
-- 🚀 I enjoy building **real-world systems**, working with **data-driven solutions**, and collaborating in **agile teams** to deliver impactful software
-- 🧩 **Core Concepts:** OOP • SOLID Principles • Design Patterns • REST APIs • Agile/Scrum • UI/UX Design
+##  About Me
+-  **B.Sc. in Computational Science & Artificial Intelligence** at **Zewail City of Science and Technology** (2023 – 2027) · 📍 Giza, Egypt
+-  **Software Engineer** with strong foundations in **Data Structures & Algorithms**, **Object-Oriented Design**, and **Scalable Web Applications**
+-  I enjoy building **real-world systems**, working with **data-driven solutions**, and collaborating in **agile teams** to deliver impactful software
+-  **Core Concepts:** OOP • SOLID Principles • Design Patterns • REST APIs • Agile/Scrum • UI/UX Design
 
-## 📊 GitHub Streak & Activity
+## GitHub Streak & Activity
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=khalidua&theme=nightowl&hide_border=true&cache_seconds=86400" alt="khalidua's GitHub Streak" width="49%" />
   <img src="https://www.gitskins.com/api/section/stack?username=khalidua&theme=github-dark&mode=dark" alt="Top Languages" width="49%" />
